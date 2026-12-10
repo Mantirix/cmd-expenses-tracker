@@ -59,3 +59,10 @@ class ExpenseTracker:
     def get_total(self, expenses: List[Expense]) -> float:
         """Return the total amount of the given expenses."""
         return sum(expense.amount for expense in expenses)
+
+
+    def filter_by_category(self, expenses: List[Expense],
+                           category: str) -> List[Expense]:
+        """Return only the expenses in the given category."""
+        return [expense for expense in expenses
+                if expense.category.lower() == category.lower()]
