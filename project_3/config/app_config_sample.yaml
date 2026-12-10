@@ -17,3 +17,6 @@ db:
     pool_reset_session: True
     connection_timeout: 5
     autocommit: False
+
+file:
+  expense_file: expenses.json
