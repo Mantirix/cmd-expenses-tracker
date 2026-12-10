@@ -1,0 +1,19 @@
+# Sample settings. Copy to app_config.yaml and fill in your own values.
+
+meta:
+  app_name: Expense Tracker
+  version: "1.0"
+
+db:
+  connection:
+    host: localhost
+    port: 3306        # MAMP on Windows: 3306. MAMP on Mac: 8889
+    database: expense_tracker
+    user: your_username
+    password: your_password
+  pool:
+    pool_name: expense_tracker_pool
+    pool_size: 5
+    pool_reset_session: True
+    connection_timeout: 5
+    autocommit: False
